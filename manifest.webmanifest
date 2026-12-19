@@ -1,0 +1,12 @@
+
+{
+  "name": "NEON RUSH - Arcade Racing",
+  "short_name": "NEON RUSH",
+  "description": "A futuristic neon arcade racing game",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#06051b",
+  "theme_color": "#130c36"
+}
