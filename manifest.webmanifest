@@ -19,5 +19,21 @@
       "sizes": "512x512",
       "type": "image/png"
     }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshot-home.png",
+      "sizes": "393x1294",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "NEON RUSH Main Menu"
+    },
+    {
+      "src": "./screenshot-race.png",
+      "sizes": "393x1294",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "NEON RUSH Racing Gameplay"
+    }
   ]
 }
